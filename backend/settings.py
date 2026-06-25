@@ -50,8 +50,7 @@ if not DEBUG:
 
 
 ALLOWED_HOSTS = [
-    'jobportal-api.onrender.com',
-    ".onrender.com",
+    'jobportal-api-tjpq.onrender.com',
     'localhost',
     '127.0.0.1'
 ]
@@ -201,11 +200,12 @@ STORAGES = {
 # corsheaders 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://your-vercel-app.vercel.app",
+    "https://jobportal-frontend-chi-blue.vercel.app",
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://your-vercel-app.vercel.app",
+    "https://jobportal-frontend-chi-blue.vercel.app",
+    "https://jobportal-api-tjpq.onrender.com",
 ]
 
 
