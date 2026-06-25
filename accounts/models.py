@@ -1,5 +1,6 @@
 from django.db import models
 from django.contrib.auth.models import AbstractUser
+from cloudinary_storage.storage import RawMediaCloudinaryStorage
 # Create your models here.
 
 class User(AbstractUser):
@@ -19,6 +20,7 @@ class User(AbstractUser):
     role = models.CharField(max_length=20,choices=ROLE_CHOICES)
     skills = models.TextField(blank=True,null=True,help_text="Comma seperated skills")
     resume = models.FileField(
+        storage=RawMediaCloudinaryStorage(),
         upload_to="resumes/",
         blank=True,
         null=True
